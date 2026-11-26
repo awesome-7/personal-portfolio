@@ -1,0 +1,46 @@
+/* =================================
+   PROJECT 001: BASE STYLES
+   Nwaokoji-Felix Awesome
+================================= */
+
+/* 1. CSS RESET */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 2. DESIGN VARIABLES */
+
+:root {
+  --bg-primary: #080b14;
+  --bg-secondary: #101625;
+  --bg-card: #151d30;
+
+  --text-primary: #f5f7ff;
+  --text-secondary: #a0a8bc;
+
+  --accent-primary: #526dff;
+  --accent-secondary: #8b5cf6;
+
+  --font-main: "Inter", sans-serif;
+
+  --container-width: 1200px;
+}
+
+/* 3. HTML SETTINGS */
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* 4. BODY SETTINGS */
+
+body {
+  font-family: var(--font-main);
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  line-height: 1.6;
+  min-height: 100vh;
+}
